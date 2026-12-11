@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/banner.png" alt="NaviCow — Every database, one steady hand." width="100%" />
+</p>
+
 # NaviCow
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
