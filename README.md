@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./docs/banner.png" alt="NaviCow — Every database, one steady hand." width="100%" />
+  <img src="./assets/banner.png" alt="NaviCow — Every database, one steady hand." width="100%" />
 </p>
 
 # NaviCow
@@ -17,10 +17,10 @@
 ### Workspace Launchpad — Dark Obsidian & Light Studio Themes
 | Dark Obsidian Theme | Light Studio Theme |
 |---|---|
-| ![NaviCow Dark Obsidian Theme](./docs/screenshots/welcome-dark.png) | ![NaviCow Light Studio Theme](./docs/screenshots/welcome-light.png) |
+| ![NaviCow Dark Obsidian Theme](./assets/screenshots/welcome-dark.png) | ![NaviCow Light Studio Theme](./assets/screenshots/welcome-light.png) |
 
 ### SSH Bastion Tunnel & `~/.ssh` Private Key Picker
-![NaviCow SSH Tunnel Configuration](./docs/screenshots/connection-ssh.png)
+![NaviCow SSH Tunnel Configuration](./assets/screenshots/connection-ssh.png)
 
 ---
 

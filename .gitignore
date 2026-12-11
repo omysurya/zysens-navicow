@@ -9,3 +9,5 @@ session-*.md
 *.sqlite-wal
 *.sqlite-shm
 release-assets/
+anti-slop/
+docs/
