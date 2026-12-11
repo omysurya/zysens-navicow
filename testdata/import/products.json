@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Keyboard",
+    "price": 89.9,
+    "tags": [
+      "input"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Monitor",
+    "price": 249.0,
+    "tags": [
+      "display",
+      "4k"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Mouse",
+    "price": 39.5,
+    "tags": [
+      "input"
+    ]
+  }
+]

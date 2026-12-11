@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+.DS_Store
+*.log
+.env
+.env.*
+session-*.md
+*.sqlite-wal
+*.sqlite-shm
+release-assets/

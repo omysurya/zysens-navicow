@@ -1,0 +1,5 @@
+{"id": 1, "kind": "signup", "amount": 12.5, "note": "sample 1"}
+{"id": 2, "kind": "purchase", "amount": 25.0, "note": "sample 2"}
+{"id": 3, "kind": "signup", "amount": 37.5, "note": null}
+{"id": 4, "kind": "purchase", "amount": 50.0, "note": "sample 4"}
+{"id": 5, "kind": "signup", "amount": 62.5, "note": "sample 5"}
